@@ -9,7 +9,7 @@ def read_file(file_path: str) -> list[str]:
     file_path -- the path to the file to read. 
 
     Outputs:
-    lines: the lines as a list of strings.
+    lines -- the lines as a list of strings.
     """
     lines: list[str] = []
     with open(file_path, 'r') as input:
@@ -26,7 +26,7 @@ def get_ids(lines: list[str]) -> dict[int, int]:
     lines -- list of the parsed file lines as strings. 
 
     Outputs:
-    IDs-- a dict of IDs sorted in descending order by appearance count [ID, count].
+    IDs -- a dict of IDs sorted in descending order by appearance count [ID, count].
     """
     ids: dict[int, int] = {}
 
